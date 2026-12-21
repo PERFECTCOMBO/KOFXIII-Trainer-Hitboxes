@@ -41,6 +41,10 @@ makes a network request - only this script does, and only when you run it.
 
 Versions are build dates written MM DD YYYY, for example `12202026`.
 
+To silence the in-game notices, create an empty file named `updates.off` in the
+`KOF13ComboCreator` folder beside the game, the same way `editor.off` and
+`report.off` work. `UPDATE.cmd` still reports on the command line when you run it.
+
 ## Training menu
 
 ![Expanded training menu, gauge settings](training-menu.jpg)
