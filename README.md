@@ -32,6 +32,15 @@ pre-install files. Unsupported executables or conflicting shared-file mods are
 refused. Report the exact error or `installer-error.txt` when requesting help;
 review it for local paths before sharing it.
 
+## Check for updates
+
+`UPDATE.cmd` asks GitHub whether a newer release exists. It downloads nothing and
+installs nothing: it prints the newest version, and leaves a short note that the
+trainer shows in the bottom-left corner next time you play. The game itself never
+makes a network request - only this script does, and only when you run it.
+
+Versions are build dates written MM DD YYYY, for example `12202026`.
+
 ## Training menu
 
 ![Expanded training menu, gauge settings](training-menu.jpg)
