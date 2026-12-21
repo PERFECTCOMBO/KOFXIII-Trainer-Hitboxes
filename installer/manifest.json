@@ -1,0 +1,34 @@
+[
+  {
+    "path": "dinput8.dll",
+    "sha256": "d3bf4e6944dd9f448e354db4ed53eb3b3a5a6f313d123e9eebf71287715d998c"
+  },
+  {
+    "path": "KOF13InputChain.dll",
+    "sha256": "b29166e10244fd24a90e113f9df41c40ed8abc122645de64b7a4e1ecb12e3727"
+  },
+  {
+    "path": "KOF13NativeHitboxes.dll",
+    "sha256": "324eb9950d794c701cad698dc9607e67f83e2994413b2ef665a9ecfd2818851d"
+  },
+  {
+    "path": "KOF13RecordingSlots.dll",
+    "sha256": "2b3d68b2d3bfc9823205f69a309ea3105b748ff8b5090b58d42a86a024c67040"
+  },
+  {
+    "path": "KOF13HITBOX/disabled.txt",
+    "sha256": "1184b6db7367ce3138b57bbbbbcd83d3306dee130eb160fecc74c3a277632dcf"
+  },
+  {
+    "path": "script/main.lua",
+    "sha256": "e0c65ccb761a97957d561b84c5eae20cee5a2aa3fbe05b532f0446d3f5f41a5c"
+  },
+  {
+    "path": "ui/practice_menu.gfx",
+    "sha256": "533852954f54b8352e4a073c2814f4cf88c8df97693241e7732fe2157f6c756c"
+  },
+  {
+    "path": "ui/practice_score_board.gfx",
+    "sha256": "5a6a807bee0503e1d82ef89c1ee6524d5ca9f91860fe0e129b3f5c6838fddf9f"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "clean-or-unrelated-mods",
+    "requirements": [
+      {
+        "path": "script/main.lua",
+        "sha256": "f009169eb929955e5b9fd3618fb0bd72f3f5acaaae50565736732aeb2ee52783"
+      },
+      {
+        "path": "script/scene_config.lua",
+        "sha256": "c6497b13f1bd4579175ed0f95c8eaf7494634278b0ca180ea8c2ce7833c7ce7d"
+      },
+      {
+        "path": "ui/practice_menu.gfx",
+        "sha256": "d8335a6e1569e03fb4e16444d62034babf59ae75cca68fd14bf5c1b2b1fbfdce"
+      },
+      {
+        "path": "ui/practice_score_board.gfx",
+        "sha256": "47b7c6d9e9a39a38a0f6be575fe3c7fbb5814d7c7ecf8dea639386615e4624e5"
+      },
+      {
+        "path": "dinput8.dll",
+        "sha256": null
+      },
+      {
+        "path": "KOF13RecordingSlots.dll",
+        "sha256": null
+      },
+      {
+        "path": "KOF13PreviousDinput8.dll",
+        "sha256": null
+      },
+      {
+        "path": "KOF13InputChain.dll",
+        "sha256": null
+      },
+      {
+        "path": "KOF13NativeHitboxes.dll",
+        "sha256": null
+      }
+    ],
+    "overrides": []
+  },
+  {
+    "overrides": [],
+    "requirements": [
+      {
+        "path": "dinput8.dll",
+        "sha256": "bf8ac50dc69bdd3facb8f1afa4db6589ea3633712f17855e8055cb85524ef676"
+      },
+      {
+        "path": "KOF13HITBOX/KOF13HITBOX.exe",
+        "sha256": "ae6429db7ff4b5d45bfd44b978f0935e35a95c0172f89ce3e5afa8610e7e32c0"
+      },
+      {
+        "path": "KOF13HITBOX/Kof13ImGui.dll",
+        "sha256": "65b50f904c0f8427f1f39d8d94ae9a1194c1e7d12c611b94419224b1f580983d"
+      },
+      {
+        "path": "KOF13HITBOX/reference-data.xml",
+        "sha256": "b802dfa3ecdfb6a313a2a6298435b4faa7948718c4d36380f54e7d9a34e8edd7"
+      },
+      {
+        "path": "KOF13HITBOX/special-moves.xml",
+        "sha256": "df58fbe2c4af4d63930a976ee4c7c20242cc9b744057f3ccfdb6bb12a9893fbc"
+      },
+      {
+        "path": "KOF13RecordingSlots.dll",
+        "sha256": "82a3aa28928328cdde42b3af7fbe0295d4b91b793262ec51ed47ef290891b8af"
+      },
+      {
+        "path": "script/main.lua",
+        "sha256": "e0c65ccb761a97957d561b84c5eae20cee5a2aa3fbe05b532f0446d3f5f41a5c"
+      },
+      {
+        "path": "ui/practice_menu.gfx",
+        "sha256": "533852954f54b8352e4a073c2814f4cf88c8df97693241e7732fe2157f6c756c"
+      },
+      {
+        "path": "ui/practice_score_board.gfx",
+        "sha256": "5a6a807bee0503e1d82ef89c1ee6524d5ca9f91860fe0e129b3f5c6838fddf9f"
+      },
+      {
+        "path": "KOF13InputChain.dll",
+        "sha256": null
+      },
+      {
+        "path": "KOF13NativeHitboxes.dll",
+        "sha256": null
+      },
+      {
+        "path": "KOF13PreviousDinput8.dll",
+        "sha256": null
+      },
+      {
+        "path": "script/scene_config.lua",
+        "sha256": "c6497b13f1bd4579175ed0f95c8eaf7494634278b0ca180ea8c2ce7833c7ce7d"
+      }
+    ],
+    "id": "standalone-trainer-beta6"
+  }
+]
